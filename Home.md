@@ -10,6 +10,10 @@ This wiki serves as additional documentation for Rophako, including some of its 
 4. [[Create the Admin User]]
 5. [[Customizing Your Website]]
 
+# Tips and Tricks
+
+* [[Markdown Pages]] - Configuring the settings and enabling a Table of Contents for Markdown pages.
+
 # Technical Notes
 
 * [[Database System]] - How Rophako stores its data
